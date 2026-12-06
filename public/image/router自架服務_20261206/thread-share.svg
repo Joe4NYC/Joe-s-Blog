@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" role="img" aria-label="比較圖：一般貼文工具每次分享產生一條新連結；計劃中的分享串用同一條連結逐條追加，有連結可看、發文要密碼">
+<style>
+.bg{fill:#ffffff;stroke:#e5e5e5}.t{fill:#1f2330;font-family:"PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif}
+.m{fill:#6b7080}.box{fill:#f4f5f6;stroke:#d9dbe0}.acc{fill:#eef0ff;stroke:#2337ff}.at{fill:#2337ff}.ln{stroke:#9aa0ad;fill:none;stroke-width:1.6}
+.ok{fill:#1a8f5a}.bad{fill:#d14343}.okb{fill:#e8f6ef;stroke:#1a8f5a}.badb{fill:#fdeeee;stroke:#d14343}.ah{fill:#9aa0ad}
+@media (prefers-color-scheme:dark){.bg{fill:#161822;stroke:#2d3244}.t{fill:#e6e8ef}.m{fill:#8b8fa0}.box{fill:#1f2230;stroke:#3d4253}.acc{fill:#1d2140;stroke:#7b8cff}.at{fill:#7b8cff}.ln{stroke:#5d6375}.ah{fill:#5d6375}.okb{fill:#13261d}.badb{fill:#2a1617}.ok{fill:#3fbf84}.bad{fill:#f07070}}
+</style><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="ah"/></marker></defs>
+<rect class="bg" x="1" y="1" width="858" height="418" rx="14"/>
+<text class="t" x="32" y="44" font-size="20" font-weight="700">每次一條新連結，還是一串用到底</text>
+<text class="t m" x="32" y="68" font-size="13">Joe's Drop 計劃中的文字分享功能（未實作，內容示意）</text>
+<rect class="badb" x="32" y="92" width="380" height="300" rx="12"/>
+<text class="t bad" x="52" y="122" font-size="15" font-weight="700">常見做法：每貼一次，一條新連結</text>
+<rect class="box" x="52" y="140" width="340" height="40" rx="8"/>
+<text class="t" x="68" y="165" font-size="13">連結 1：第一段程式碼</text>
+<rect class="box" x="52" y="192" width="340" height="40" rx="8"/>
+<text class="t" x="68" y="217" font-size="13">連結 2：修改後的版本</text>
+<rect class="box" x="52" y="244" width="340" height="40" rx="8"/>
+<text class="t" x="68" y="269" font-size="13">連結 3：朋友的回覆</text>
+<text class="t m" x="52" y="320" font-size="12.5">連結散落在不同對話</text>
+<text class="t m" x="52" y="342" font-size="12.5">要找回上下文就要逐條翻</text>
+<rect class="okb" x="448" y="92" width="380" height="300" rx="12"/>
+<text class="t ok" x="468" y="122" font-size="15" font-weight="700">計劃中：一串一條連結，逐條追加</text>
+<rect class="acc" x="468" y="140" width="340" height="144" rx="8"/>
+<text class="t at" x="484" y="164" font-size="13" font-weight="700">同一條連結</text>
+<rect class="box" x="484" y="176" width="308" height="30" rx="6"/>
+<text class="t" x="498" y="196" font-size="12.5">第 1 條：第一段程式碼</text>
+<rect class="box" x="484" y="212" width="308" height="30" rx="6"/>
+<text class="t" x="498" y="232" font-size="12.5">第 2 條：修改後的版本</text>
+<rect class="box" x="484" y="248" width="308" height="30" rx="6"/>
+<text class="t" x="498" y="268" font-size="12.5">第 3 條：朋友的回覆</text>
+<text class="t m" x="468" y="320" font-size="12.5">有連結就能看；發文要該串的密碼</text>
+<text class="t m" x="468" y="342" font-size="12.5">Markdown 程式碼區塊 · 永久保留</text>
+</svg>
