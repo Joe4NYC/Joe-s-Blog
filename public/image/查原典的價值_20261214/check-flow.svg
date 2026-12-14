@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" role="img" aria-label="流程圖：讀二手研究時記下引文與出處，找原典點校本，逐字核對字句、人數、年份；一致就直接引原典卷頁，有異就從原文並在注腳說明；注腳初引寫完整出處，全文不用同上">
+<style>
+.bg{fill:#ffffff;stroke:#e5e5e5}.t{fill:#1f2330;font-family:"PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif}
+.m{fill:#6b7080}.box{fill:#f4f5f6;stroke:#d9dbe0}.acc{fill:#eef0ff;stroke:#2337ff}.at{fill:#2337ff}.ln{stroke:#9aa0ad;fill:none;stroke-width:1.6}
+.ok{fill:#1a8f5a}.bad{fill:#d14343}.okb{fill:#e8f6ef;stroke:#1a8f5a}.badb{fill:#fdeeee;stroke:#d14343}.ah{fill:#9aa0ad}
+@media (prefers-color-scheme:dark){.bg{fill:#161822;stroke:#2d3244}.t{fill:#e6e8ef}.m{fill:#8b8fa0}.box{fill:#1f2230;stroke:#3d4253}.acc{fill:#1d2140;stroke:#7b8cff}.at{fill:#7b8cff}.ln{stroke:#5d6375}.ah{fill:#5d6375}.okb{fill:#13261d}.badb{fill:#2a1617}.ok{fill:#3fbf84}.bad{fill:#f07070}}
+</style><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="ah"/></marker></defs>
+<rect class="bg" x="1" y="1" width="858" height="358" rx="14"/>
+<text class="t" x="32" y="44" font-size="20" font-weight="700">每一條引文，回到原典核一次</text>
+<text class="t m" x="32" y="68" font-size="13">寫論文時處理二手引文的流程</text>
+<rect class="box" x="32" y="110" width="170" height="70" rx="10"/>
+<text class="t" x="48" y="140" font-size="15" font-weight="700">讀二手研究</text>
+<text class="t m" x="48" y="164" font-size="12.5">記下引文與出處</text>
+<path class="ln" d="M202 145H228" marker-end="url(#a)"/>
+<rect class="box" x="232" y="110" width="170" height="70" rx="10"/>
+<text class="t" x="248" y="140" font-size="15" font-weight="700">找原典點校本</text>
+<text class="t m" x="248" y="164" font-size="12.5">例：中華書局本，記卷頁</text>
+<path class="ln" d="M402 145H428" marker-end="url(#a)"/>
+<rect class="acc" x="432" y="110" width="170" height="70" rx="10"/>
+<text class="t at" x="448" y="140" font-size="15" font-weight="700">逐字核對</text>
+<text class="t m" x="448" y="164" font-size="12.5">字句、人數、年份</text>
+<path class="ln" d="M602 132L648 118" marker-end="url(#a)"/>
+<path class="ln" d="M602 160L648 216" marker-end="url(#a)"/>
+<rect class="okb" x="652" y="84" width="176" height="64" rx="10"/>
+<text class="t ok" x="668" y="110" font-size="15" font-weight="700">一致</text>
+<text class="t" x="668" y="132" font-size="12.5">直接引原典卷頁</text>
+<rect class="badb" x="652" y="188" width="176" height="64" rx="10"/>
+<text class="t bad" x="668" y="214" font-size="15" font-weight="700">有異</text>
+<text class="t" x="668" y="236" font-size="12.5">從原文，注腳說明差異</text>
+<rect class="acc" x="32" y="280" width="796" height="50" rx="10"/>
+<text class="t" x="52" y="311" font-size="13">注腳：作者，《書名》（出版地：出版社，年份），頁碼——初引寫完整出處，全文不用「同上」</text>
+</svg>
