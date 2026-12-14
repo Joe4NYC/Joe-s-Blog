@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" role="img" aria-label="對照表：二手轉述與中華書局點校本原文的三類差異。字句：轉述作唯才是擇，原文作惟材是擇；人數：轉述作五十三名、增加六十一名，原文作宋琮等五十二人、取任伯安等六十一人皆北士；年份：轉述說洪熙元年即立南北卷南六北四，原文是洪熙元年定南人十六北人十四，分南北中卷在宣德、正統間">
+<style>
+.bg{fill:#ffffff;stroke:#e5e5e5}.t{fill:#1f2330;font-family:"PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif}
+.m{fill:#6b7080}.box{fill:#f4f5f6;stroke:#d9dbe0}.acc{fill:#eef0ff;stroke:#2337ff}.at{fill:#2337ff}.ln{stroke:#9aa0ad;fill:none;stroke-width:1.6}
+.ok{fill:#1a8f5a}.bad{fill:#d14343}.okb{fill:#e8f6ef;stroke:#1a8f5a}.badb{fill:#fdeeee;stroke:#d14343}.ah{fill:#9aa0ad}
+@media (prefers-color-scheme:dark){.bg{fill:#161822;stroke:#2d3244}.t{fill:#e6e8ef}.m{fill:#8b8fa0}.box{fill:#1f2230;stroke:#3d4253}.acc{fill:#1d2140;stroke:#7b8cff}.at{fill:#7b8cff}.ln{stroke:#5d6375}.ah{fill:#5d6375}.okb{fill:#13261d}.badb{fill:#2a1617}.ok{fill:#3fbf84}.bad{fill:#f07070}}
+</style><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="ah"/></marker></defs>
+<rect class="bg" x="1" y="1" width="858" height="418" rx="14"/>
+<text class="t" x="32" y="44" font-size="20" font-weight="700">二手轉述 vs 原文：三類差異</text>
+<text class="t m" x="32" y="68" font-size="13">左：二手研究的引文；右：中華書局點校本原文</text>
+<text class="t bad" x="170" y="94" font-size="13" font-weight="700">二手轉述</text>
+<text class="t ok" x="490" y="94" font-size="13" font-weight="700">原文</text>
+<rect class="box" x="32" y="104" width="124" height="84" rx="10"/>
+<text class="t" x="48" y="140" font-size="15" font-weight="700">字句</text>
+<text class="t m" x="48" y="162" font-size="12.5">歐陽修劄子</text>
+<rect class="badb" x="170" y="104" width="300" height="84" rx="10"/>
+<text class="t" x="188" y="152" font-size="15">「唯才是擇」</text>
+<rect class="okb" x="490" y="104" width="338" height="84" rx="10"/>
+<text class="t" x="508" y="152" font-size="15">「惟材是擇」</text>
+<rect class="box" x="32" y="200" width="124" height="84" rx="10"/>
+<text class="t" x="48" y="236" font-size="15" font-weight="700">人數</text>
+<text class="t m" x="48" y="258" font-size="12.5">《明史．選舉二》</text>
+<rect class="badb" x="170" y="200" width="300" height="84" rx="10"/>
+<text class="t" x="188" y="234" font-size="14">「五十三名」</text>
+<text class="t" x="188" y="262" font-size="14">「增加六十一名」</text>
+<rect class="okb" x="490" y="200" width="338" height="84" rx="10"/>
+<text class="t" x="508" y="234" font-size="14">「宋琮等五十二人」</text>
+<text class="t" x="508" y="262" font-size="14">「取任伯安等六十一人，皆北士」</text>
+<rect class="box" x="32" y="296" width="124" height="84" rx="10"/>
+<text class="t" x="48" y="332" font-size="15" font-weight="700">年份</text>
+<text class="t m" x="48" y="354" font-size="12.5">《明史．選舉二》</text>
+<rect class="badb" x="170" y="296" width="300" height="84" rx="10"/>
+<text class="t" x="188" y="330" font-size="14">洪熙元年即立南北卷</text>
+<text class="t" x="188" y="358" font-size="14">「南六北四」</text>
+<rect class="okb" x="490" y="296" width="338" height="84" rx="10"/>
+<text class="t" x="508" y="330" font-size="14">洪熙元年定「南人十六，北人十四」</text>
+<text class="t" x="508" y="358" font-size="14">分南北中卷在宣德、正統間</text>
+<text class="t m" x="32" y="404" font-size="12.5">原文據《歐陽修全集》（2001）、《明史》（1974），均為中華書局點校本</text>
+</svg>
